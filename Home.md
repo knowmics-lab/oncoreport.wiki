@@ -1,7 +1,7 @@
 **OncoReport** is a user-friendly software for the analysis of DNAseq of both solid and liquid biopsy samples with the aim to identify the patients' tumor mutations permitting the construction of the best therapy for the patient.
 
 
-
+![immagine](https://user-images.githubusercontent.com/57007795/151794368-902242bd-e6ca-48cf-8108-b794fa6497c1.png)
 
 
 The software performs two types of analysis:

@@ -10,7 +10,7 @@ After the unzip of the folder, to visualize the report it is necessary to click 
 The report is composed by four principal section and by "other details".
 ![immagine](https://user-images.githubusercontent.com/57007795/163543515-19b9dd0e-055a-45f0-a57d-d58cc3e334e5.png)
 
-**Theraputic indications**
+## Theraputic indications
 
 ![immagine](https://user-images.githubusercontent.com/57007795/163544477-8e6b3d1c-d7b1-4ff2-a0a6-ffb777da80b2.png)
 
@@ -75,16 +75,19 @@ With the same concept of the previous section, this one states the interaction b
 These guidelines are normally consulted by the oncologist, so they have been added to the report to permit an easy and faster consultation of the information. The guidelines will bring information about the primary disease inserted by the user at the beginning of the analysis.
 
 
-##Drug response
+## Drug response
 
 ![immagine](https://user-images.githubusercontent.com/57007795/167894604-d66652ea-db00-4382-a85e-3bf2c5432cdf.png)
 
 ##Mutations Annotations
 ![immagine](https://user-images.githubusercontent.com/57007795/167895058-2480c923-db34-4f8e-b5c1-33a954d38e93.png)
 
-##Off-labels indications
+## Off-labels indications
+![immagine](https://user-images.githubusercontent.com/57007795/167897266-7962cfd4-18a1-4315-82b8-610f84e560d6.png)
 
-##Known-drug resistance
+## Known-drug resistance
+![immagine](https://user-images.githubusercontent.com/57007795/167897317-7e956b9d-3793-4511-a575-720941b9d7ac.png)
+
 
 
 

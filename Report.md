@@ -36,11 +36,57 @@ The **Clinical Significance** changes when the evidence type change. For our pur
 ![immagine](https://user-images.githubusercontent.com/57007795/163546083-c46f0124-87f1-481c-941f-d2fed8197b32.png)
 
 **Trials** Clicking on trials the users can reach the "ClinicalTrials.gov" page where they will find all the existing trials for the drug-variant combination.
-**References**
+**References** Clicking on reference the users reach the Reference Section. Here, they will be able to consult the pubmed paper from which the evidence was taken clicking on the PMID. 
+![immagine](https://user-images.githubusercontent.com/57007795/167871106-e3b18b56-f007-4696-9ac5-4d0caf9e366f.png)
+
 **Score**
+The evidence score is calculated using variant's pathogenic information, the repetition of the drug for the same mutation and the evidence publication year.
+
 **AIFA**, **EMA**, **FDA**
+Information about the approval of medicines by the AIFA, EMA and FDA agency. When there are three ticks it means that the drug or the combination of drugs is approved by all the agency. 
+
+![immagine](https://user-images.githubusercontent.com/57007795/167890613-14092357-2601-4faa-a535-c993d5c78511.png)
+
+When the "x" is found, it means that at least one of the drugs it is not approved for that specific agency.
+
+![immagine](https://user-images.githubusercontent.com/57007795/167890395-af1d96c9-eb1c-4c20-84f1-d7ba5bbf76bd.png)
+
 **Publication year**
+The year of the evidence pubblication.
  
+## Drug-Drug interactions
+![immagine](https://user-images.githubusercontent.com/57007795/167891126-4de6c20f-9ddf-400d-a164-cde590bdd784.png)
+
+Information, taken from drugbank, about the interactions between the drugs already taken by the patient and the drugs recommended by the system.
+
+![immagine](https://user-images.githubusercontent.com/57007795/167891171-6ef750b3-fc76-4028-b074-f3a4ff81fc33.png)
+
+Information, taken from drugbank, about the interactions between the drugs.
+
+This section permits to avoid unpleasant side-effects to the patients, understanding the role of a combination of drugs to the organism.
+
+## Drug-Food interactions
+With the same concept of the previous section, this one states the interaction between drugs and food permitting to avoid side-effects, as nausea, to the patients under a specific therapy.
+![immagine](https://user-images.githubusercontent.com/57007795/167892488-ce805af4-95f2-49c6-8be5-351ff020b8cf.png)
+
+##ESMO Guidelines
+![immagine](https://user-images.githubusercontent.com/57007795/167892875-faef0dd3-5d10-47f1-abcc-71f1863c96db.png)
+
+These guidelines are normally consulted by the oncologist, so they have been added to the report to permit an easy and faster consultation of the information. The guidelines will bring information about the primary disease inserted by the user at the beginning of the analysis.
+
+
+##Drug response
+
+![immagine](https://user-images.githubusercontent.com/57007795/167894604-d66652ea-db00-4382-a85e-3bf2c5432cdf.png)
+
+##Mutations Annotations
+![immagine](https://user-images.githubusercontent.com/57007795/167895058-2480c923-db34-4f8e-b5c1-33a954d38e93.png)
+
+##Off-labels indications
+
+##Known-drug resistance
+
+
 
 
 

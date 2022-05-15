@@ -27,12 +27,12 @@ The **evidence type**, can be:
 * Functional, if the variant causes or not alteration of the function of the protein produced by the gene.
 This information is taken from the two databases: CIViC and Cancer Genome Interpreter (CGI).
 The **Clinical Significance** changes when the evidence type changes. For our purpose the most interesting are:
-* Sensitivity/Response that it is associated with the possible response of the patient to the treatment with that specific drug for that specific mutation;
-* Resistance, the resistant to the treatment with the specific drugs in presence of that mutation. 
-* Adverse Response to the drug treatment
+* Sensitivity/Response which is associated with the possible response of the patient, having that specific mutation, to the treatment with that drug;
+* Resistance, which is associated with the possible resistance of the patient, having that specific mutation, to the treatment with that drug;
+* Adverse Response to the drug treatment;
 * Reduced Sensitivity when the patients respond to the treatment, but not in the best way possible.
 **Type** of mutation which can be somatic or germline.
-**Details**, when details about that evidence exists the user can click on the plus and arrive to the subsection ***Clinical Evidence Details*** where it is possible to find information about the evidence and the study of that evidence. 
+**Details**, when details about that evidence exists the user can click on the plus and reach to the subsection ***Clinical Evidence Details*** where it is possible to find information about the evidence and the study of that evidence. 
 ![immagine](https://user-images.githubusercontent.com/57007795/163546083-c46f0124-87f1-481c-941f-d2fed8197b32.png)
 
 **Trials** Clicking on trials the users can reach the "ClinicalTrials.gov" page where they will find all the existing trials for the drug-variant combination.
@@ -43,16 +43,16 @@ The **Clinical Significance** changes when the evidence type changes. For our pu
 The evidence score is calculated using variant's pathogenic information, the repetition of the drug for the same mutation and the evidence publication year.
 
 **AIFA**, **EMA**, **FDA**
-Information about the approval of medicines by the AIFA, EMA and FDA agency. When there are three ticks it means that the drug or the combination of drugs is approved by all the agency. 
+Information about the approval of drugs by the AIFA, EMA and FDA agencies. When there are three ticks it means that the drug or the combination of drugs has been approved by all the agency. 
 
 ![immagine](https://user-images.githubusercontent.com/57007795/167890613-14092357-2601-4faa-a535-c993d5c78511.png)
 
-When the "x" is found, it means that at least one of the drugs it is not approved for that specific agency.
+When the "x" is found, it means that at least one of the drug has not been approved by that specific agency.
 
 ![immagine](https://user-images.githubusercontent.com/57007795/167890395-af1d96c9-eb1c-4c20-84f1-d7ba5bbf76bd.png)
 
 **Publication year**
-The year of the evidence pubblication.
+The year of the evidence publication.
  
 ## Drug-Drug interactions
 ![immagine](https://user-images.githubusercontent.com/57007795/167891126-4de6c20f-9ddf-400d-a164-cde590bdd784.png)
@@ -63,16 +63,16 @@ Information, taken from drugbank, about the interactions between the drugs alrea
 
 Information, taken from drugbank, about the interactions between the drugs.
 
-This section permits to avoid unpleasant side-effects to the patients, understanding the role of a combination of drugs to the organism.
+This section allows to prevent unpleasant side-effects to the patients, understanding the role of a combination of drugs to the organism.
 
 ## Drug-Food interactions
-With the same concept of the previous section, this one states the interaction between drugs and food permitting to avoid side-effects, as nausea, to the patients under a specific therapy.
+This section provides information about the interaction between drugs and food allowing to be aware about side-effects, as nausea, to the patients under a specific therapy.
 ![immagine](https://user-images.githubusercontent.com/57007795/167892488-ce805af4-95f2-49c6-8be5-351ff020b8cf.png)
 
 ##ESMO Guidelines
 ![immagine](https://user-images.githubusercontent.com/57007795/167892875-faef0dd3-5d10-47f1-abcc-71f1863c96db.png)
 
-These guidelines are normally consulted by the oncologist, so they have been added to the report to permit an easy and faster consultation of the information. The guidelines will bring information about the primary disease inserted by the user at the beginning of the analysis.
+These guidelines, commonly consulted by the oncologists, have been added to the report to allow an easy and fast consultation. The guidelines will bring information about the primary disease inserted by the user at the beginning of the analysis.
 
 
 ## Drug response

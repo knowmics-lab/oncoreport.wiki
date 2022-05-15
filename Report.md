@@ -7,7 +7,7 @@ To reach this purpose, it employees several databases which will allow to synthe
 When the analysis finish the user can both interactively consult the report from the app or download locally a compressed version of it. 
 Once decompressed the report will be available within a folder and the user will be able to consult it by clicking on the "index" file.
 
-The report is composed by four main sections and by a further one named "other details".
+The report is composed by four main sections. An additional section named "other details" provides further information on the mutation annotations.
 ![immagine](https://user-images.githubusercontent.com/57007795/163543515-19b9dd0e-055a-45f0-a57d-d58cc3e334e5.png)
 
 ## Therapeutic indications
@@ -15,19 +15,19 @@ The report is composed by four main sections and by a further one named "other d
 ![immagine](https://user-images.githubusercontent.com/57007795/163544477-8e6b3d1c-d7b1-4ff2-a0a6-ffb777da80b2.png)
 
 
-In this section it is possible to find two tables, the first one with mutations which have clinical impact. These mutations have an evidence level that goes from Validated association, to clinical evidence arriving to FDA approved drugs. The second table is called ***other evidences*** it includes all the mutations that have as evicence level "Case study", "Preclinical evidence" and so on. This means that the evidence it is not already used in clinical context.
+This section contains two tables providing information on the mutations' clinical impact. The first table reports mutations yielding therapeutic evidence going from Validated association, to clinical evidence and FDA approved drugs. The second table is called ***other evidences*** which are not already used in the clinical context. It includes all the mutations that have been marked as "Case study" evidence level, "Preclinical evidence" and so on. 
 
-In both tables the user will find the **name of the gene and the variants** which have been found mutated in the patient, the **drugs** associated with this specific mutation. The presence of more than one drug per row indicates the use of these drugs in combination. 
-The **evidence type**, so if the evidence is:
-* predictive and so associated with a drug that can bring a response;
-* Diagnostic, this undeline the impact of the mutation on the patient;
-* Prognostic, the impact of a vatiant on the patient's disease;
-* Predisposing, the possibility that the variant predispose the patient to the illness;
+In both tables the user will find the **name of the gene and the variants** which have been found mutated in the patient, the **drugs** associated with this specific mutation. The presence of more than one drug per row indicates the usage of such drugs in combination. 
+The **evidence type**, can be:
+* predictive and therefore associated with a drug that can bring a response;
+* Diagnostic, this underlines the impact of the mutation on the patient;
+* Prognostic, the impact of a variant on the patient's disease;
+* Predisposing, the possibility that the variant predisposes the patient to the illness;
 * Oncogenic, a somatic variant that it is involved in tumor pathogenesis;
-* Functional, if the variant causes or not alteration to the function of the protein producted by the gene.
-This information is taken from the two databases used to create this section, CIViC and Cancer Genome Interpreter (CGI).
-The **Clinical Significance** changes when the evidence type change. For our purpose the most interesting are:
-* Sensitivity/Response that it is associated with the possible response of the patient to the treatment with that specific drug for that specific mutation
+* Functional, if the variant causes or not alteration of the function of the protein produced by the gene.
+This information is taken from the two databases: CIViC and Cancer Genome Interpreter (CGI).
+The **Clinical Significance** changes when the evidence type changes. For our purpose the most interesting are:
+* Sensitivity/Response that it is associated with the possible response of the patient to the treatment with that specific drug for that specific mutation;
 * Resistance, the resistant to the treatment with the specific drugs in presence of that mutation. 
 * Adverse Response to the drug treatment
 * Reduced Sensitivity when the patients respond to the treatment, but not in the best way possible.

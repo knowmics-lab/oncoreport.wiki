@@ -1,16 +1,16 @@
 # The Report
-OncoReport goal is the production of a therapy report which describes all the possible annotation for the patients mutation.
-It employes several databases permitting the creation of a precision medicine therapy for the patient.
+OncoReport' goal is the automatic generation of a report describing all the possible annotations (both prognostic and therapeutic) associated to the patients' mutations.
+To reach this purpose, it employees several databases which will allow to synthetize a **precision medicine therapy report** for the patient.
 
 ![immagine](https://user-images.githubusercontent.com/57007795/163543139-4829d077-320b-46d7-b2ed-eaa0ceaf1bfd.png)
 
-When the analysis finish the user can both visualize the report from the app or download the zip of the report. 
-After the unzip of the folder, to visualize the report it is necessary to click on "index".
+When the analysis finish the user can both interactively consult the report from the app or download locally a compressed version of it. 
+Once decompressed the report will be available within a folder and the user will be able to consult it by clicking on the "index" file.
 
-The report is composed by four principal section and by "other details".
+The report is composed by four main sections and by a further one named "other details".
 ![immagine](https://user-images.githubusercontent.com/57007795/163543515-19b9dd0e-055a-45f0-a57d-d58cc3e334e5.png)
 
-## Theraputic indications
+## Therapeutic indications
 
 ![immagine](https://user-images.githubusercontent.com/57007795/163544477-8e6b3d1c-d7b1-4ff2-a0a6-ffb777da80b2.png)
 

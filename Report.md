@@ -17,10 +17,10 @@ The report is composed by four main sections. An additional section named "other
 
 This section contains two tables providing information on the mutations' clinical impact. The first table reports mutations yielding therapeutic evidence going from Validated association, to clinical evidence and FDA approved drugs. The second table is called ***other evidences*** which are not already used in the clinical context. It includes all the mutations that have been marked as "Case study" evidence level, "Preclinical evidence" and so on. 
 
-In both tables the user will find the **name of the gene and the variants** which have been found mutated in the patient, the **drugs** associated with this specific mutation. The presence of more than one drug per row indicates the usage of such drugs in combination. 
+In both tables the user will find the **name of the gene and the variants** which have been found mutated in the patient and the **drugs** associated with these specific mutations. The presence of more than one drug per row indicates the usage of such drugs in combination. 
 The **evidence type**, can be:
 * predictive and therefore associated with a drug that can bring a response;
-* Diagnostic, this underlines the impact of the mutation on the patient;
+* Diagnostic, this underlines the impact, positive (e.g. higer incidence of the disease) or negative (e.g. lower incidence of the disease), of the mutation on the patient;
 * Prognostic, the impact of a variant on the patient's disease;
 * Predisposing, the possibility that the variant predisposes the patient to the illness;
 * Oncogenic, a somatic variant that it is involved in tumor pathogenesis;

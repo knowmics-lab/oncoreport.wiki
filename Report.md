@@ -78,16 +78,34 @@ These guidelines, commonly consulted by the oncologists, have been added to the 
 ## Drug response
 
 ![immagine](https://user-images.githubusercontent.com/57007795/167894604-d66652ea-db00-4382-a85e-3bf2c5432cdf.png)
+Evidence taken from PharmGKB database. The user can found information about the gene with the variant indicated with rs code and the drug associated with its clinical significance (toxicity, efficacy). For each evidence also details are provided.
 
 ##Mutations Annotations
 ![immagine](https://user-images.githubusercontent.com/57007795/167895058-2480c923-db34-4f8e-b5c1-33a954d38e93.png)
+Annotation for each mutation which have been found in the analysis. 
+For each mutation the user will find:
+* Gene name
+* Chromosome 
+* Position
+* Ref Base
+* Var Base
+* The change that the mutation cause (e.g. Synonymous, Missense, intron, etc.)
+* Clinical Significance by Clinvar (e.g. Benign, Pathogenic, etc.)
+* Clinical Significance by Cosmic (e.g. Neutral, Pathogenic, etc.)
+* Allele Frequency
+* Depth of the mutation in variant calling step
+* Genotype: 0/1 Heterozygote, 1/1 Homozygote
+* Class: SNP or Indel
+* Type of mutation (e.g. Somatic, Germline)
 
 ## Off-labels indications
 ![immagine](https://user-images.githubusercontent.com/57007795/167897266-7962cfd4-18a1-4315-82b8-610f84e560d6.png)
+Therapeutic indication concerning a gene-variant couple in disease different from the one studied by the user.
+These information can be essential when no evidence is found in therapeutic indication.
 
 ## Known-drug resistance
 ![immagine](https://user-images.githubusercontent.com/57007795/167897317-7e956b9d-3793-4511-a575-720941b9d7ac.png)
-
+Information taken from the COSMIC database about the resistance to a drug in specific cancer with that variant mutation.
 
 
 

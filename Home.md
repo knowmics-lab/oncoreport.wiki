@@ -4,7 +4,8 @@
 **OncoReport** is a user-friendly software system for the analysis of DNA-seq data coming either from solid or liquid biopsy samples. The aim of **OncoReport** to identify the patients' tumor mutations allowing the help in the definition of the most suitable therapy.
 
 
-![immagine](https://github.com/user-attachments/assets/2cd54267-6e86-46ca-837d-74d6a7b2e12a)
+![immagine](https://github.com/user-attachments/assets/bb7b7e8f-e838-4791-82ca-76736f6aced0)
+![immagine](https://github.com/user-attachments/assets/175b5a5b-f8c2-4747-a812-87781475d65e)
 
 
 The software performs two types of analysis:
